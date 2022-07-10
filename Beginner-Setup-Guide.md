@@ -20,7 +20,7 @@ Once you open it, type `java -version` and press enter. Look at the output. It s
 
 ![image](https://user-images.githubusercontent.com/15217292/178127182-9066ba7e-9505-4b54-be48-b99cf1ad7ec3.png)
 
-If you see output that is similar to the one above and the version is 11, you can move to the next step.
+If you see output that is similar to the one above and the version is 11, you can move to the [next step](https://github.com/daplf/PokemonBDSPAutoMusic/wiki/Beginner-Setup-Guide#step-2---download-the-tool).
 
 If the command prompt complaints about not finding `java` you need to add it to your `PATH` environment variable. You can do this by using the search icon again:
 
