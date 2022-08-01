@@ -158,7 +158,9 @@ If you are using Streamlabs, you can use the Virtual Webcam feature:
 
 By clicking `Start Virtual Webcam`, Streamlabs will basically create another camera that your computer will recognize. This camera will output the content of your current scene. You can then use this virtual camera as input to the tool. Note that a virtual camera is a separate camera, which means that if you already had 2 physical cameras attached to your pc, you now have 3 total cameras (2 physical and 1 virtual). As such, in this scenario, we would now have 0, 1 and 2 as possible camera numbers.
 
-If you are not using Streamlabs, there are other solutions, but I have never tried them, so you'll have to explore them by yourself. I know OBS has a plugin that adds this feature, but I never tried it, so I don't know how well it works. There's probably other solutions out there outside OBS and Streamlabs as well.
+If you are using OBS, there is a virtual camera plugin that should also work. OBS also has a built-in virtual camera, but this doesn't seem to work, so you're better off using the plugin.
+
+If you are not using Streamlabs or OBS, there are other solutions, but I have never tried them, so you'll have to explore them by yourself
 
 Once you have this setup, you need to figure out the resolution and coordinates of the game window. The following options need to be set:
 
