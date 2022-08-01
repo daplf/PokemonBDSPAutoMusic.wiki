@@ -150,7 +150,7 @@ The type of song list you provide needs to be specified using the `-st` property
 
 The remaining required options refer to the capture card. A capture card is seen as a camera by your computer. Each camera in your computer is assigned a number, starting at 0. If you have a webcam and a capture card attached to your computer, one of them will be camera 0 and the other will be camera 1. The tool needs to receive this number. The best way to find out the number is to just use all the possible numbers and check if the tool works. If it doesn't, you move on to the next number. So, if you have 2 cameras attached to your computer, you would try to run the tool with 0 and 1. The camera option is `-d`.
 
-Since you will most likely be using some piece of software to record/stream your game, you might need to setup some kind of Virtual Camera. You only need this if your capture card can only be used by one application at a time (you should check if that's the case). If your capture card doesn't work with multiple apps, continue reading. Otherwise, you can skip to [Running the Tool](https://github.com/daplf/PokemonBDSPAutoMusic/wiki/Beginner-Setup-Guide#step-5---running-the-tool).
+Since you will most likely be using some piece of software to record/stream your game, you might need to setup some kind of Virtual Camera. You only need this if your capture card can only be used by one application at a time (you should check if that's the case).
 
 If you are using Streamlabs, you can use the Virtual Webcam feature:
 
