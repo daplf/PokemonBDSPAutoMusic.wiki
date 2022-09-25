@@ -119,6 +119,7 @@ legendary-appears=C:\\path\\to\\legendary-appears.wav
 catastrophe=C:\\path\\to\\catastrophe.wav
 lake-caverns=C:\\path\\to\\lake-caverns.wav
 battle-dialga-palkia=C:\\path\\to\\battle-dialga-palkia.wav
+battle-azelf-mesprit-uxie=C:\\path\\to\\battle-azelf-mesprit-uxie.wav
 sunyshore-city-day=C:\\path\\to\\sunyshore-city-day.wav
 sunyshore-city-night=C:\\path\\to\\sunyshore-city-day.wav
 victory-road=C:\\path\\to\\victory-road.wav
@@ -134,6 +135,12 @@ victory-champion=C:\\path\\to\\victory-champion.wav
 hall-of-fame=C:\\path\\to\\hall-of-fame.wav
 congratulations-hall-of-fame=C:\\path\\to\\congratulations-hall-of-fame.wav
 ending-theme=C:\\path\\to\\ending-theme.wav
+fight-area-day=C:\\path\\to\\fight-area-day.wav
+fight-area-night=C:\\path\\to\\fight-area-night.wav
+route-225-day=C:\\path\\to\\route-225-day.wav
+route-225-night=C:\\path\\to\\route-225-night.wav
+stark-mountain=C:\\path\\to\\stark-mountain.wav
+battle-legendary=C:\\path\\to\\battle-legendary.wav
 ```
 
 You should replace the paths with your own paths to the song files. The songs need to be in `.wav` format. As an alternative, you can also use youtube videos, but this is experimental and slightly unstable. However, it's probably better to experiment with youtube videos first to make sure everything works. If it does, you can then setup the `.wav` files. For youtube videos, you need to use the youtube URLs instead of the file URIs, like so:
