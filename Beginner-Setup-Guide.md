@@ -154,7 +154,7 @@ You need to fill this out for all the songs, but you can just use one or two and
 
 The type of song list you provide needs to be specified using the `-st` property. The default is `local`, but you can also use `youtube`.
 
-## Step 4 - Finding your capture card and resolution
+## Step 5 - Finding your capture card and resolution
 
 The remaining required options refer to the capture card. A capture card is seen as a camera by your computer. Each camera in your computer is assigned a number, starting at 0. If you have a webcam and a capture card attached to your computer, one of them will be camera 0 and the other will be camera 1. The tool needs to receive this number. The best way to find out the number is to just use all the possible numbers and check if the tool works. If it doesn't, you move on to the next number. So, if you have 2 cameras attached to your computer, you would try to run the tool with 0 and 1. The camera option is `-d`.
 
@@ -190,7 +190,7 @@ You can find these on Streamlabs by right clicking the game window source and se
 
 ![image](https://user-images.githubusercontent.com/15217292/178128102-c8258b4f-cbec-4fd1-af4a-8e07ebac600c.png)
 
-## Step 5 - Running the tool
+## Step 6 - Running the tool
 
 Now that we have figured out all the options to provide the tool, we can actually run it:
 
