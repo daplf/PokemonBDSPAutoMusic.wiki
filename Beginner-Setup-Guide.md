@@ -30,7 +30,7 @@ This should open a window like this:
 
 ![image](https://user-images.githubusercontent.com/15217292/178127250-37e2fc30-dac3-4733-b8c8-998ba53edae2.png)
 
-You then click on `Environment Variables`, which should open another window, listing all your environment variables (user and system). You then need to update your `Path` variable (user or system, doesn't really matter here). Add a new entry to the `Path` variable with the full path to you `java` executable. This should be something like this: `C:\Program Files\Java\jdk-11\bin` (you should use the Windows explorer to actually look for it, since the `jdk-11` folder might have a different name).
+You then click on `Environment Variables`, which should open another window, listing all your environment variables (user and system). You then need to update your `Path` variable (user or system, doesn't really matter here). Add a new entry to the `Path` variable with the full path to your `java` executable. This should be something like this: `C:\Program Files\Java\jdk-11\bin` (you should use the Windows explorer to actually look for it, since the `jdk-11` folder might have a different name).
 
 Once your `PATH` is updated, you can retry the previous command (you will need to close and re-open your command prompt).
 
