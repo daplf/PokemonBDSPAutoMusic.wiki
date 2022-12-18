@@ -1,4 +1,4 @@
-This guide should help you setup the Pokemon BDSP AutoMusic tool. This is tailored to people with no dev experience. If you have dev experience, you're probably better of with the instructions in the [README](https://github.com/daplf/PokemonBDSPAutoMusic#usage).
+This guide should help you setup the Pokemon BDSP AutoMusic tool. This is tailored to people with no dev experience. If you have dev experience, you're probably better off with the instructions in the [README](https://github.com/daplf/PokemonBDSPAutoMusic#usage).
 
 Note: This tutorial assumes you are using Windows. I have never tested this tool on other operating systems.
 
