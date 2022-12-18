@@ -206,4 +206,4 @@ When the tool opens, you should see a window like this:
 
 At the top you should see the current song being played (in this case it's Twinleaf Town, which is the first one). The rest of the screen has buttons for all the possible locations/states in the game. You can test the tool by opening your game in Twinleaf Town and walking up to Route 201. The song should change.
 
-Note that each location/state can transition to a number of subsequent states. These transitions are tied to whatever is on screen. This means that even if you use one of the buttons to change the state, the state will still transition to the next ones in line if it identifies something on screen that matches a possible transition,
+Note that each location/state can transition to a number of subsequent states. These transitions are tied to whatever is on screen. This means that even if you use one of the buttons to change the state, the state will still transition to the next ones in line if it identifies something on screen that matches a possible transition.
